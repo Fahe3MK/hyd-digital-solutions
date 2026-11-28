@@ -11,10 +11,10 @@
   const CONFIG = {
     // WhatsApp number in international format WITHOUT + or spaces
     // Example: Pakistan 0300 1234567 → 923001234567
-    whatsappNumber: '03312858819',
+    whatsappNumber: '03166563864',
 
     // Display format (shown in UI)
-    whatsappDisplay: '+92 331 2858 819',
+    whatsappDisplay: '+92 316 6563 864',
 
     // Business email
     email: 'hello@hyddigitalsolutions.com',
